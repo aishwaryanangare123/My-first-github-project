@@ -1,4 +1,5 @@
 discount = 0
+count =1
 amount = 1200
 if amount > 1000:
     discount = amount * 10/100
